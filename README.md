@@ -19,5 +19,3 @@
     <img src="https://skillicons.dev/icons?i=androidstudio,apollo,azure,bash,bitbucket,c,cpp,css,discord,eclipse,figma,firebase,gcp,git,github,heroku,html,idea,ai,java,jenkins,js,jquery,latex,maven,mysql,photoshop,php,postman,pycharm,python,react,spring,ubuntu,wordpress" />
   </a>
 </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=adamstol&show_icons=true&locale=en&layout=compact&theme=radical" alt="adamstol" /></p>
