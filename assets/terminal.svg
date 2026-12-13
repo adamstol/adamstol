@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="438" viewBox="0 0 1280 438" role="img" aria-label="whoami">
+<defs>
+  <linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14100d"/><stop offset="1" stop-color="#0c0a09"/></linearGradient>
+  <linearGradient id="edge" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="0" y1="0" x2="1280" y2="0">
+    <stop offset="0" stop-color="#fbbf24"/><stop offset="0.25" stop-color="#f97316"/><stop offset="0.5" stop-color="#ef4444"/>
+    <stop offset="0.75" stop-color="#f97316"/><stop offset="1" stop-color="#fbbf24"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1280 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <style>
+    text { font: 500 21px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, 'Liberation Mono', monospace; white-space: pre; }
+    .pr { fill:#f97316; font-weight:700 } .path { fill:#fbbf24; font-weight:700 } .dim { fill:#57534e }
+    .cm { fill:#fafaf9 } .out { fill:#a8a29e } .okc { fill:#4ade80 }
+    .ln { opacity:0; animation: show .01s forwards; }
+    @keyframes show { to { opacity:1 } }
+    .cur { fill:#fbbf24; animation: bl 1s steps(1) infinite; }
+    @keyframes bl { 50% { opacity:0 } }
+    .ttl { font: 600 15px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, 'Liberation Mono', monospace; fill:#57534e; letter-spacing:1px }
+  </style>
+</defs>
+<rect x="1" y="1" width="1278" height="436" rx="16" fill="url(#tb)" stroke="url(#edge)" stroke-opacity="0.6" stroke-width="1.5"/>
+<rect x="1" y="1" width="1278" height="46" rx="16" fill="#ffffff" fill-opacity="0.025"/>
+<circle cx="32" cy="24" r="7" fill="#ff5f57"/><circle cx="56" cy="24" r="7" fill="#febc2e"/><circle cx="80" cy="24" r="7" fill="#28c840"/>
+<text x="640.0" y="29" text-anchor="middle" class="ttl">adam@github · zsh</text>
+<line x1="1" x2="1279" y1="47" y2="47" stroke="#ffffff" stroke-opacity="0.06"/>
+<g class="ln" style="animation-delay:0.40s"><text x="40" y="98" class="pr">adam@github</text><text x="178.6" y="98" class="dim">:</text><text x="191.2" y="98" class="path">~</text><text x="203.8" y="98" class="dim">$</text></g><text x="229.0" y="98" class="cm" clip-path="url(#c0)">whoami</text><clipPath id="c0"><rect x="229.0" y="76" height="32" width="0"><animate attributeName="width" begin="0.55s" dur="0.30s" from="0" to="77.6" fill="freeze"/></rect></clipPath>
+<text x="40" y="136" class="ln out" style="animation-delay:1.10s">Adam Stolnits · software engineer</text>
+<g class="ln" style="animation-delay:1.45s"><text x="40" y="174" class="pr">adam@github</text><text x="178.6" y="174" class="dim">:</text><text x="191.2" y="174" class="path">~</text><text x="203.8" y="174" class="dim">$</text></g><text x="229.0" y="174" class="cm" clip-path="url(#c2)">cat ./focus</text><clipPath id="c2"><rect x="229.0" y="152" height="32" width="0"><animate attributeName="width" begin="1.60s" dur="0.55s" from="0" to="140.6" fill="freeze"/></rect></clipPath>
+<text x="40" y="212" class="ln out" style="animation-delay:2.40s">full stack web  ·  applied AI  ·  systems</text>
+<g class="ln" style="animation-delay:2.75s"><text x="40" y="250" class="pr">adam@github</text><text x="178.6" y="250" class="dim">:</text><text x="191.2" y="250" class="path">~</text><text x="203.8" y="250" class="dim">$</text></g><text x="229.0" y="250" class="cm" clip-path="url(#c4)">cat ./status</text><clipPath id="c4"><rect x="229.0" y="228" height="32" width="0"><animate attributeName="width" begin="2.90s" dur="0.60s" from="0" to="153.2" fill="freeze"/></rect></clipPath>
+<text x="40" y="288" class="ln okc" style="animation-delay:3.75s">● open to new grad opportunities</text>
+<g class="ln" style="animation-delay:4.10s"><text x="40" y="326" class="pr">adam@github</text><text x="178.6" y="326" class="dim">:</text><text x="191.2" y="326" class="path">~</text><text x="203.8" y="326" class="dim">$</text></g><text x="229.0" y="326" class="cm" clip-path="url(#c6)">cat ./motto</text><clipPath id="c6"><rect x="229.0" y="304" height="32" width="0"><animate attributeName="width" begin="4.25s" dur="0.55s" from="0" to="140.6" fill="freeze"/></rect></clipPath>
+<text x="40" y="364" class="ln out" style="animation-delay:5.05s">learning something new every day.</text>
+<g class="ln" style="animation-delay:5.40s"><text x="40" y="402" class="pr">adam@github</text><text x="178.6" y="402" class="dim">:</text><text x="191.2" y="402" class="path">~</text><text x="203.8" y="402" class="dim">$</text><rect x="229.0" y="384" width="12" height="22" class="cur"/></g>
+</svg>

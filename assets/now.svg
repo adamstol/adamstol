@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="168" viewBox="0 0 1280 168" role="img" aria-label="Currently">
+<defs>
+  <linearGradient id="cedge" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="0" y1="0" x2="1280" y2="0">
+    <stop offset="0" stop-color="#fbbf24"/><stop offset="0.25" stop-color="#f97316"/><stop offset="0.5" stop-color="#ef4444"/>
+    <stop offset="0.75" stop-color="#f97316"/><stop offset="1" stop-color="#fbbf24"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1280 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <style>
+    .lab { font: 700 14px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, 'Liberation Mono', monospace; fill:#f97316; letter-spacing:3px }
+    .dot { font: 700 12px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, 'Liberation Mono', monospace; fill:#fbbf24 }
+    .ttl { font: 700 26px 'Segoe UI', -apple-system, 'Helvetica Neue', Inter, Arial, sans-serif; fill:#fafaf9 }
+    .sub { font: 400 17px 'Segoe UI', -apple-system, 'Helvetica Neue', Inter, Arial, sans-serif; fill:#a8a29e }
+    .card { animation: up .9s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes up { from { opacity:0; transform: translateY(14px) } to { opacity:1; transform:none } }
+  </style>
+</defs>
+<g class="card" style="animation-delay:0.00s">
+  <rect x="1" y="1" width="406" height="166" rx="14" fill="#14100d" stroke="url(#cedge)" stroke-opacity=".55" stroke-width="1.5"/>
+  <rect x="25" y="26" width="44" height="44" rx="11" fill="#f97316" fill-opacity=".12"/>
+  <g transform="translate(35 36)"><path d="M4 20 L13 11 M11 5 L19 13 L22 10 L14 2 Z" stroke="#f97316" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <text x="85" y="54" class="lab">BUILDING</text>
+  <text x="375" y="46" class="dot">●<animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></text>
+  <text x="25" y="112" class="ttl">Throw Everything</text>
+  <text x="25" y="142" class="sub">a Twitch extension for interactive streams</text>
+</g>
+<g class="card" style="animation-delay:0.15s">
+  <rect x="437" y="1" width="406" height="166" rx="14" fill="#14100d" stroke="url(#cedge)" stroke-opacity=".55" stroke-width="1.5"/>
+  <rect x="461" y="26" width="44" height="44" rx="11" fill="#f97316" fill-opacity=".12"/>
+  <g transform="translate(471 36)"><path d="M3 4 H10 Q12 4 12 6 V21 Q12 19 10 19 H3 Z M21 4 H14 Q12 4 12 6 V21 Q12 19 14 19 H21 Z" stroke="#f97316" stroke-width="2.2" fill="none" stroke-linejoin="round"/></g>
+  <text x="521" y="54" class="lab">LEARNING</text>
+  <text x="811" y="46" class="dot">●<animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.4s" repeatCount="indefinite"/></text>
+  <text x="461" y="112" class="ttl">C++ and SQL</text>
+  <text x="461" y="142" class="sub">going deeper on systems and data</text>
+</g>
+<g class="card" style="animation-delay:0.30s">
+  <rect x="873" y="1" width="406" height="166" rx="14" fill="#14100d" stroke="url(#cedge)" stroke-opacity=".55" stroke-width="1.5"/>
+  <rect x="897" y="26" width="44" height="44" rx="11" fill="#f97316" fill-opacity=".12"/>
+  <g transform="translate(907 36)"><circle cx="12" cy="12" r="9.5" stroke="#f97316" stroke-width="2.2" fill="none"/><circle cx="12" cy="12" r="5" stroke="#f97316" stroke-width="2.2" fill="none"/><circle cx="12" cy="12" r="1.6" fill="#fbbf24"/></g>
+  <text x="957" y="54" class="lab">LOOKING FOR</text>
+  <text x="1247" y="46" class="dot">●<animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.8s" repeatCount="indefinite"/></text>
+  <text x="897" y="112" class="ttl">new grad SWE roles</text>
+  <text x="897" y="142" class="sub">let's talk, links are up top</text>
+</g>
+</svg>
